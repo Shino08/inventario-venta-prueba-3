@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { useInventario } from '../../hooks/useInventario';
-import { SearchBar } from '../ui/SearchBar';
-import { Button } from '../ui/Button';
-import { Modal } from '../ui/Modal';
-import { SaborCard } from '../Inventory/Cards/SaborCard';
-import { SaborForm } from '../Inventory/Forms/SaborForm';
+import { useInventario } from '../hooks/useInventario';
+import { SearchBar } from '../components/ui/SearchBar';
+import { Button } from '../components/ui/Button';
+import { Modal } from '../components/ui/Modal';
+import { SaborCard } from '../components/Inventory/Cards/SaborCard';
+import { SaborForm } from '../components/Inventory/Forms/SaborForm';
 
 export const SaboresPage = () => {
   const { sabores, agregarSabor, actualizarSabor, eliminarSabor } = useInventario();

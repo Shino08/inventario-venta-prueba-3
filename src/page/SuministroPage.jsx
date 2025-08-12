@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
-import { SuministroCard } from "../Inventory/Cards/SuministroCard";
-import { SuministroForm } from "../Inventory/Forms/SuministroForm";
-import { Modal } from "../ui/Modal";
-import { Button } from "../ui/Button";
-import { SearchBar } from "../ui/SearchBar";
+import { SuministroCard } from "../components/Inventory/Cards/SuministroCard";
+import { SuministroForm } from "../components/Inventory/Forms/SuministroForm";
+import { Modal } from "../components/ui/Modal";
+import { Button } from "../components/ui/Button";
+import { SearchBar } from "../components/ui/SearchBar";
 
 export const SuministrosPage = () => {
   // Estado para gestión de suministros

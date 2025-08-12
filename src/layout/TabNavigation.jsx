@@ -7,7 +7,7 @@ export const TabNavigation = () => {
     { id: 'sabores', label: 'Sabores', path: '/inventario/sabores' },
     { id: 'ingredientes', label: 'Ingredientes', path: '/inventario/ingredientes' },
     { id: 'suministros', label: 'Suministros', path: '/inventario/suministros' },
-    { id: 'alertas', label: 'Alertas de Stock', path: '/inventario/alertas' }
+    { id: 'alertas', label: 'Alertas de Stock', path: '/inventario/alertas' },
   ];
 
   return (
@@ -30,5 +30,3 @@ export const TabNavigation = () => {
     </div>
   );
 };
-
-

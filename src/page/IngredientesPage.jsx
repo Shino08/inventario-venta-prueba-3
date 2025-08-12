@@ -1,10 +1,10 @@
 import { useState } from "react";
-import { useInventario } from "../../hooks/useInventario";
-import { IngredienteForm } from "../Inventory/Forms/IngredienteForm";
-import { IngredientesTable } from "../Inventory/Tables/IngredientesTable";
-import { Modal } from "../ui/Modal";
-import { Button } from "../ui/Button";
-import { SearchBar } from "../ui/SearchBar";
+import { useInventario } from "../hooks/useInventario";
+import { IngredienteForm } from "../components/Inventory/Forms/IngredienteForm";
+import { IngredientesTable } from "../components/Inventory/Tables/IngredientesTable";
+import { Modal } from "../components/ui/Modal";
+import { Button } from "../components/ui/Button";
+import { SearchBar } from "../components/ui/SearchBar";
 
 export const IngredientesPage = () => {
   const {

@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { useInventario } from '../../hooks/useInventario';
+import { useInventario } from '../hooks/useInventario';
 import { Header } from '../layout/Header';
 
 export const Dashboard = () => {

@@ -1,7 +1,5 @@
 import { useState, useEffect, useMemo } from 'react';
-import { AlertasPanel } from '../Inventory/Alerts/AlertasPanel';
-import { Button } from '../ui/Button';
-import { SearchBar } from '../ui/SearchBar';
+import { AlertasPanel } from '../components/Inventory/Alerts/AlertasPanel';
 
 export const AlertasPage = () => {
   // Estados para datos de inventario
