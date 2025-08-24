@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import {Sidebar} from '../layout/Sidebar';
-import {TabNavigation} from '../layout/TabNavigation';
+import {TabNavigationSales} from '../components/Sales/TabNavigationSales';
 import {SalesRegistration} from '../components/Sales/SalesRegistration';
 import {SalesHistory} from '../components/Sales/SalesHistory';
 import {SalesReports} from '../components/Sales/SalesReports';
@@ -71,7 +71,7 @@ export const SalesPage = () => {
       <Sidebar />
       <div className="flex-1 p-8">
         <h1 className="text-3xl font-bold mb-8">Ventas</h1>
-        <TabNavigation activeTab={activeTab} onTabChange={setActiveTab} />
+        <TabNavigationSales activeTab={activeTab} onTabChange={setActiveTab} />
         {renderTabContent()}
       </div>
     </div>
